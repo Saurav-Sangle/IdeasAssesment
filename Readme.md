@@ -110,7 +110,7 @@ Create a season (advanced — with splitting):
 ```bash
 curl -X POST http://localhost:8080/seasons/advanced \
   -H "Content-Type: application/json" \
-  -d '{"startDate":"2026-12-26","endDate":"2027-01-01","price":500.0}'
+  -d '{"startDate":"2026-12-26","endDate":"2027-01-01","price":500}'
 ```
 
 Fetch seasons:
